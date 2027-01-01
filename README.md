@@ -2755,6 +2755,11 @@ The following additions are explicitly discussed in Table 6 under trajectory dis
    ![](https://img.shields.io/badge/-Level--L4-059669) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-2563eb)  
    *Taxonomy:* L4. *Updated object(s):* 4.4 Skill Library; 2.2 Knowledge Memory.
 
+1. **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction**  
+   [[Paper](https://arxiv.org/abs/2611.10439)] · arXiv:2611.10439  
+   ![](https://img.shields.io/badge/-Level--L4-059669) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Memory_&_Knowledge-059669)  
+   *Taxonomy:* L4. *Updated object(s):* 2.1 Experience Memory.
+
 </details>
 
 <a id="5-l5---from-environmental-adaptation-to-meta-improvement"></a>
